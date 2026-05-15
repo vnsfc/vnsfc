@@ -1,5 +1,7 @@
-## Hi there 👋
+## Manager FC
+## Simulador do Campeonato Brasileiro
 
+https://github.com/joaopedrommm/manager-fc
 <!--
 **vnsfc/vnsfc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
